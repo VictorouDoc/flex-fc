@@ -1,7 +1,7 @@
 // ============================================================
 //  DATA.JS — généré automatiquement par fetch_games.js
-//  le 03/12/2026 03:15:13
-//  190 games de Flex (queue 440), min 5 joueurs du roster.
+//  le 04/12/2026 04:52:24
+//  194 games de Flex (queue 440), min 5 joueurs du roster.
 //  Pour mettre à jour : node fetch_games.js RGAPI-xxxx
 // ============================================================
 
@@ -12477,6 +12477,266 @@ const GAMES = [
         "cs": 49,
         "damage": 32111,
         "vision": 140
+      }
+    ]
+  },
+  {
+    "id": "EUW1_8064819612",
+    "date": "2026-12-03",
+    "victory": false,
+    "duration": "25:43",
+    "teamKills": 15,
+    "teamDamage": 100379,
+    "players": [
+      {
+        "name": "Thanus",
+        "role": "TOP",
+        "champion": "Gnar",
+        "kills": 4,
+        "deaths": 4,
+        "assists": 4,
+        "cs": 187,
+        "damage": 25340,
+        "vision": 20
+      },
+      {
+        "name": "Miso",
+        "role": "JGL",
+        "champion": "Sylas",
+        "kills": 2,
+        "deaths": 9,
+        "assists": 3,
+        "cs": 139,
+        "damage": 17761,
+        "vision": 19
+      },
+      {
+        "name": "Kanye West",
+        "role": "MID",
+        "champion": "Ahri",
+        "kills": 6,
+        "deaths": 9,
+        "assists": 1,
+        "cs": 168,
+        "damage": 21473,
+        "vision": 16
+      },
+      {
+        "name": "Jordan Carter",
+        "role": "ADC",
+        "champion": "Ezreal",
+        "kills": 2,
+        "deaths": 7,
+        "assists": 3,
+        "cs": 156,
+        "damage": 12426,
+        "vision": 16
+      },
+      {
+        "name": "Pyyrat",
+        "role": "SUP",
+        "champion": "Swain",
+        "kills": 1,
+        "deaths": 6,
+        "assists": 9,
+        "cs": 32,
+        "damage": 23379,
+        "vision": 72
+      }
+    ]
+  },
+  {
+    "id": "EUW1_8064868832",
+    "date": "2026-12-03",
+    "victory": false,
+    "duration": "28:00",
+    "teamKills": 20,
+    "teamDamage": 89759,
+    "players": [
+      {
+        "name": "Miso",
+        "role": "TOP",
+        "champion": "Gragas",
+        "kills": 1,
+        "deaths": 4,
+        "assists": 4,
+        "cs": 190,
+        "damage": 18024,
+        "vision": 24
+      },
+      {
+        "name": "Pyyrat",
+        "role": "JGL",
+        "champion": "Naafiri",
+        "kills": 9,
+        "deaths": 8,
+        "assists": 5,
+        "cs": 186,
+        "damage": 31114,
+        "vision": 21
+      },
+      {
+        "name": "Jordan Carter",
+        "role": "MID",
+        "champion": "TwistedFate",
+        "kills": 6,
+        "deaths": 3,
+        "assists": 7,
+        "cs": 168,
+        "damage": 16160,
+        "vision": 26
+      },
+      {
+        "name": "Lionel Messi",
+        "role": "ADC",
+        "champion": "Corki",
+        "kills": 3,
+        "deaths": 10,
+        "assists": 4,
+        "cs": 187,
+        "damage": 15870,
+        "vision": 14
+      },
+      {
+        "name": "Kanye West",
+        "role": "SUP",
+        "champion": "Alistar",
+        "kills": 1,
+        "deaths": 7,
+        "assists": 16,
+        "cs": 19,
+        "damage": 8591,
+        "vision": 83
+      }
+    ]
+  },
+  {
+    "id": "EUW1_8064917947",
+    "date": "2026-12-03",
+    "victory": true,
+    "duration": "32:44",
+    "teamKills": 35,
+    "teamDamage": 147925,
+    "players": [
+      {
+        "name": "Lionel Messi",
+        "role": "TOP",
+        "champion": "DrMundo",
+        "kills": 3,
+        "deaths": 8,
+        "assists": 6,
+        "cs": 234,
+        "damage": 36200,
+        "vision": 22
+      },
+      {
+        "name": "Pyyrat",
+        "role": "JGL",
+        "champion": "Nidalee",
+        "kills": 13,
+        "deaths": 4,
+        "assists": 13,
+        "cs": 248,
+        "damage": 37694,
+        "vision": 45
+      },
+      {
+        "name": "Miso",
+        "role": "MID",
+        "champion": "Syndra",
+        "kills": 4,
+        "deaths": 7,
+        "assists": 12,
+        "cs": 255,
+        "damage": 25486,
+        "vision": 25
+      },
+      {
+        "name": "Kanye West",
+        "role": "ADC",
+        "champion": "Lucian",
+        "kills": 9,
+        "deaths": 5,
+        "assists": 7,
+        "cs": 238,
+        "damage": 32593,
+        "vision": 22
+      },
+      {
+        "name": "Thanus",
+        "role": "SUP",
+        "champion": "Pyke",
+        "kills": 6,
+        "deaths": 7,
+        "assists": 12,
+        "cs": 34,
+        "damage": 15952,
+        "vision": 114
+      }
+    ]
+  },
+  {
+    "id": "EUW1_8064966032",
+    "date": "2026-12-03",
+    "victory": false,
+    "duration": "24:38",
+    "teamKills": 15,
+    "teamDamage": 62822,
+    "players": [
+      {
+        "name": "Kanye West",
+        "role": "TOP",
+        "champion": "Yone",
+        "kills": 2,
+        "deaths": 12,
+        "assists": 2,
+        "cs": 152,
+        "damage": 11612,
+        "vision": 15
+      },
+      {
+        "name": "Pyyrat",
+        "role": "JGL",
+        "champion": "Elise",
+        "kills": 4,
+        "deaths": 7,
+        "assists": 5,
+        "cs": 148,
+        "damage": 14644,
+        "vision": 19
+      },
+      {
+        "name": "Miso",
+        "role": "MID",
+        "champion": "Malzahar",
+        "kills": 4,
+        "deaths": 6,
+        "assists": 4,
+        "cs": 189,
+        "damage": 13773,
+        "vision": 15
+      },
+      {
+        "name": "Thanus",
+        "role": "ADC",
+        "champion": "Yunara",
+        "kills": 4,
+        "deaths": 9,
+        "assists": 5,
+        "cs": 175,
+        "damage": 17286,
+        "vision": 4
+      },
+      {
+        "name": "Lionel Messi",
+        "role": "SUP",
+        "champion": "Braum",
+        "kills": 1,
+        "deaths": 8,
+        "assists": 5,
+        "cs": 23,
+        "damage": 5507,
+        "vision": 37
       }
     ]
   }
