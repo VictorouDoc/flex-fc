@@ -1,7 +1,7 @@
 // ============================================================
 //  DATA.JS — généré automatiquement par fetch_games.js
-//  le 04/12/2026 04:52:24
-//  194 games de Flex (queue 440), min 5 joueurs du roster.
+//  le 05/12/2026 12:44:29
+//  195 games de Flex (queue 440), min 5 joueurs du roster.
 //  Pour mettre à jour : node fetch_games.js RGAPI-xxxx
 // ============================================================
 
@@ -12737,6 +12737,71 @@ const GAMES = [
         "cs": 23,
         "damage": 5507,
         "vision": 37
+      }
+    ]
+  },
+  {
+    "id": "EUW1_8066128400",
+    "date": "2026-12-05",
+    "victory": true,
+    "duration": "25:16",
+    "teamKills": 48,
+    "teamDamage": 119592,
+    "players": [
+      {
+        "name": "Miso",
+        "role": "TOP",
+        "champion": "Akali",
+        "kills": 16,
+        "deaths": 4,
+        "assists": 4,
+        "cs": 210,
+        "damage": 28314,
+        "vision": 15
+      },
+      {
+        "name": "Lionel Messi",
+        "role": "JGL",
+        "champion": "Khazix",
+        "kills": 6,
+        "deaths": 4,
+        "assists": 9,
+        "cs": 212,
+        "damage": 20218,
+        "vision": 24
+      },
+      {
+        "name": "Kanye West",
+        "role": "MID",
+        "champion": "Kassadin",
+        "kills": 14,
+        "deaths": 7,
+        "assists": 7,
+        "cs": 153,
+        "damage": 28348,
+        "vision": 19
+      },
+      {
+        "name": "Pyyrat",
+        "role": "ADC",
+        "champion": "Caitlyn",
+        "kills": 11,
+        "deaths": 5,
+        "assists": 4,
+        "cs": 206,
+        "damage": 34848,
+        "vision": 14
+      },
+      {
+        "name": "ThanosDZ",
+        "role": "SUP",
+        "champion": "Blitzcrank",
+        "kills": 1,
+        "deaths": 9,
+        "assists": 15,
+        "cs": 23,
+        "damage": 7864,
+        "vision": 35
       }
     ]
   }
